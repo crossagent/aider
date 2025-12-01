@@ -47,6 +47,10 @@ EXCEPTIONS = [
         True,
         "The API provider timed out without returning a response. They may be down or overloaded.",
     ),
+    ExInfo("BadGatewayError", True, "The API provider's servers are down or overloaded."),
+    ExInfo("ErrorEventError", True, None),
+    ExInfo("ImageFetchError", True, None),
+    ExInfo("LlmProviderError", True, None),
 ]
 
 
