@@ -17,4 +17,6 @@ else:
     except Exception:
         __version__ = safe_version + "+parse"
 
-__all__ = [__version__]
+from aider.get_repo_map import get_repo_map
+
+__all__ = [__version__, "get_repo_map"]
